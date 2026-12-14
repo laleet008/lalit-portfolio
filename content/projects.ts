@@ -2,10 +2,11 @@ import { ProjectsSchema, type Project } from "./schema";
 import { kineticTypeLab } from "./projects/kinetic-type-lab";
 import { chaiAndCo } from "./projects/chai-and-co";
 import { pixelPet } from "./projects/pixel-pet";
+import { nexusUi } from "./projects/nexus-ui";
 import { workProjects } from "./projects/work";
 
 /* Order here is display order: flagships first, then CV work, newest first. */
-export const projects: Project[] = ProjectsSchema.parse([kineticTypeLab, chaiAndCo, pixelPet, ...workProjects]);
+export const projects: Project[] = ProjectsSchema.parse([kineticTypeLab, chaiAndCo, pixelPet, nexusUi, ...workProjects]);
 
 export const featuredProjects = projects.filter((p) => p.featured);
 export const otherProjects = projects.filter((p) => !p.featured);
