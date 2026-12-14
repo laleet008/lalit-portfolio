@@ -141,6 +141,6 @@ if (simMs > 0) {
   next: "Track when the pet fell asleep or woke while you were away instead of holding one sleep flag for the whole offline window, and move the 8-bit sound effects, currently synthesised with Web Audio oscillators, behind a single mixer with a volume setting.",
   accent: "#7EC8E3",
   accentOnLight: "#456D7C",
-  featured: true,
+  featured: false,
   preview: "handheld",
 };

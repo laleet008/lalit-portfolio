@@ -6,7 +6,7 @@ import { nexusUi } from "./projects/nexus-ui";
 import { workProjects } from "./projects/work";
 
 /* Order here is display order: flagships first, then CV work, newest first. */
-export const projects: Project[] = ProjectsSchema.parse([kineticTypeLab, chaiAndCo, pixelPet, nexusUi, ...workProjects]);
+export const projects: Project[] = ProjectsSchema.parse([kineticTypeLab, chaiAndCo, nexusUi, pixelPet, ...workProjects]);
 
 export const featuredProjects = projects.filter((p) => p.featured);
 export const otherProjects = projects.filter((p) => !p.featured);

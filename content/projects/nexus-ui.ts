@@ -66,5 +66,6 @@ export const nexusUi: ProjectInput = {
   next: "Test the components by hand with NVDA, JAWS, VoiceOver and TalkBack (checks so far are automated and rule-based), cover server-side rendering with tests, and publish the package to npm.",
   accent: "#E6D36A",
   accentOnLight: "#73622A",
-  featured: false,
+  featured: true,
+  preview: "browser",
 };

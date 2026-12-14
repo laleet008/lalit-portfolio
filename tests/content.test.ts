@@ -13,7 +13,7 @@ describe("content parses", () => {
   });
 
   it("has exactly the three flagships, in order", () => {
-    expect(content.featuredProjects.map((p) => p.slug)).toEqual(["kinetic-type-lab", "chai-and-co", "pixel-pet"]);
+    expect(content.featuredProjects.map((p) => p.slug)).toEqual(["kinetic-type-lab", "chai-and-co", "nexus-ui"]);
   });
 
   it("gives every featured highlight with a code excerpt a real source file", () => {
